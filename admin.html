@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="UniQueen.pk admin orders panel." />
+    <title>Admin Orders | UniQueen.pk</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-page="admin">
+    <header class="site-header" data-header>
+      <a class="brand" href="./index.html" aria-label="UniQueen.pk home">
+        <img class="brand-mark" src="./images/LOGO.jpeg" alt="" />
+        <span>
+          <strong>UniQueen.pk</strong>
+          <small>Admin Panel</small>
+        </span>
+      </a>
+      <nav class="site-nav open">
+        <a href="./shop.html">Shop</a>
+        <button class="theme-toggle" type="button" id="logoutButton">Logout</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Orders</p>
+        <h1>Admin Panel</h1>
+        <p>Approve payments and update order status from Firestore.</p>
+      </section>
+
+      <section class="section">
+        <div class="contact-card">
+          <div class="catalog-count" id="ordersCount">Loading orders...</div>
+          <div style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse;">
+              <thead>
+                <tr>
+                  <th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--line);">Order ID</th>
+                  <th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--line);">Name</th>
+                  <th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--line);">Items</th>
+                  <th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--line);">Total</th>
+                  <th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--line);">Payment</th>
+                  <th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--line);">Status</th>
+                  <th style="text-align: left; padding: 10px; border-bottom: 1px solid var(--line);">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="ordersTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./js/admin.js"></script>
+  </body>
+</html>

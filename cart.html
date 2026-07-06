@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Review your UniQueen.pk cart before checkout." />
+    <title>Cart | UniQueen.pk</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-page="cart">
+    <header class="site-header" data-header>
+      <a class="brand" href="./index.html" aria-label="UniQueen.pk home">
+        <img class="brand-mark" src="./images/LOGO.jpeg" alt="" />
+        <span>
+          <strong>UniQueen.pk</strong>
+          <small>Wear Your Uniqueness</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" data-nav>
+        <a href="./index.html" data-active="home">Home</a>
+        <a href="./shop.html" data-active="shop">Shop</a>
+        <a href="./cart.html" data-active="cart" data-cart-count>Cart</a>
+        <a href="./about.html" data-active="about">About</a>
+        <a href="./contact.html" data-active="contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" data-theme-toggle>Moon</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Your cart</p>
+        <h1>Review your outfits</h1>
+        <p>Adjust quantities or remove items before checkout.</p>
+      </section>
+
+      <section class="section order-panel reveal">
+        <div>
+          <p class="eyebrow">Cart items</p>
+          <h2>Your selected pieces</h2>
+        </div>
+        <div>
+          <div id="cartItems"></div>
+          <p class="message-box" id="cartTotal">Total: Rs 0</p>
+          <div class="hero-actions">
+            <a class="btn ghost" href="./shop.html">Continue Shopping</a>
+            <button class="btn primary" type="button" id="checkoutButton">Checkout</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>UniQueen.pk</strong>
+        <p>Wear Your Uniqueness | Rule Like a Queen &#128081;</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/uniqueen.pk" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/@uniqueen.pk" target="_blank" rel="noreferrer">TikTok</a>
+        <a href="https://wa.me/923021328966" target="_blank" rel="noreferrer">WhatsApp</a>
+      </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/923021328966?text=Assalamualaikum%20UniQueen.pk%2C%20I%20want%20details." target="_blank" rel="noreferrer" aria-label="Order on WhatsApp">WA</a>
+    <script type="module" src="./js/cart.js"></script>
+  </body>
+</html>

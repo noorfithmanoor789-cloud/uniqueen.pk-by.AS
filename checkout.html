@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Checkout for UniQueen.pk boutique orders." />
+    <title>Checkout | UniQueen.pk</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-page="cart">
+    <header class="site-header" data-header>
+      <a class="brand" href="./index.html" aria-label="UniQueen.pk home">
+        <img class="brand-mark" src="./images/LOGO.jpeg" alt="" />
+        <span>
+          <strong>UniQueen.pk</strong>
+          <small>Wear Your Uniqueness</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" data-nav>
+        <a href="./index.html" data-active="home">Home</a>
+        <a href="./shop.html" data-active="shop">Shop</a>
+        <a href="./cart.html" data-active="cart" data-cart-count>Cart</a>
+        <a href="./about.html" data-active="about">About</a>
+        <a href="./contact.html" data-active="contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" data-theme-toggle>Moon</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero reveal">
+        <p class="eyebrow">Checkout</p>
+        <h1>Place your order</h1>
+        <p>Cash on Delivery does not require a transaction ID. Online payments do.</p>
+      </section>
+
+      <section class="section order-panel reveal">
+        <div>
+          <p class="eyebrow">Order details</p>
+          <h2 id="checkoutTotal">Total: Rs 0</h2>
+          <p id="checkoutItems"></p>
+        </div>
+        <form id="checkoutForm" class="contact-card">
+          <input type="text" id="name" placeholder="Full Name" required />
+          <input type="tel" id="phone" placeholder="Phone Number" required />
+          <input type="text" id="address" placeholder="Address" required />
+          <input type="text" id="city" placeholder="City" required />
+          <select id="paymentMethod" required>
+            <option value="">Select Payment Method</option>
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="JazzCash">JazzCash</option>
+            <option value="Easypaisa">Easypaisa</option>
+            <option value="Bank Transfer">Bank Transfer</option>
+          </select>
+          <input type="text" id="transactionId" placeholder="Transaction ID (online payments only)" />
+          <button class="btn primary" type="submit">Place Order</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>UniQueen.pk</strong>
+        <p>Wear Your Uniqueness | Rule Like a Queen &#128081;</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/uniqueen.pk" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/@uniqueen.pk" target="_blank" rel="noreferrer">TikTok</a>
+        <a href="https://wa.me/923021328966" target="_blank" rel="noreferrer">WhatsApp</a>
+      </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/923021328966?text=Assalamualaikum%20UniQueen.pk%2C%20I%20want%20details." target="_blank" rel="noreferrer" aria-label="Order on WhatsApp">WA</a>
+    <script type="module" src="./js/checkout.js"></script>
+  </body>
+</html>
